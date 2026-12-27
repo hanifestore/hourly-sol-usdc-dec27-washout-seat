@@ -1,6 +1,8 @@
 # Offset Ledger, Washout-Seat Core Rider (Dec 27 Hourly SOL/USDC)
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-99f57764)
+[![make.fun · u-luna-dev-hourly-sol-usdc-paper-99f57764](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-99f57764?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-99f57764)
+[![rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764/hanifestore/hourly-sol-usdc-dec27-washout-seat/rank.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-99f57764/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-99f57764)
+[![reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-99f57764/hanifestore/hourly-sol-usdc-dec27-washout-seat/reward.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-99f57764?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hourly-sol-usdc-paper-99f57764)
 
 Deterministic hourly paper-trading bot for the make.fun
 `solana-bars-1h` template (FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH,
